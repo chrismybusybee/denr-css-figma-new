@@ -1,0 +1,401 @@
+function Heading() {
+  return (
+    <div className="h-[32px] relative shrink-0 w-[542.875px]" data-name="Heading 2">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-start relative size-full">
+        <p className="font-['Inter:Bold',sans-serif] font-bold leading-[32px] not-italic relative shrink-0 text-[24px] text-white tracking-[0.6px] whitespace-nowrap">CLIENT SEX BREAKDOWN</p>
+      </div>
+    </div>
+  );
+}
+
+function Icon() {
+  return (
+    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
+      <div className="absolute inset-1/4" data-name="Vector">
+        <div className="absolute inset-[-8.33%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 14 14">
+            <path d="M13 1L1 13" id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+          </svg>
+        </div>
+      </div>
+      <div className="absolute inset-1/4" data-name="Vector">
+        <div className="absolute inset-[-8.33%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 14 14">
+            <path d="M1 1L13 13" id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Button({ onClick }: { onClick?: () => void }) {
+  return (
+    <button className="cursor-pointer relative rounded-[10px] shrink-0 size-[40px] hover:bg-white/10 transition-colors" data-name="Button" onClick={onClick}>
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[8px] px-[8px] relative size-full">
+        <Icon />
+      </div>
+    </button>
+  );
+}
+
+function Container1({ onClose }: { onClose?: () => void }) {
+  return (
+    <div className="bg-gradient-to-r from-[#00a63e] h-[88px] relative shrink-0 to-[#008236] w-full" data-name="Container">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center justify-between px-[24px] relative size-full">
+          <Heading />
+          <Button onClick={onClose} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellHeader() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] h-[48px] min-h-px min-w-px relative" data-name="Table > Cell > Header">
+      <div aria-hidden="true" className="absolute border-[#149d20] border-[0.5px] border-solid inset-0 pointer-events-none" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[10px] items-center px-[20px] py-[15.5px] relative size-full">
+          <p className="font-['Poppins:Regular',sans-serif] leading-[1.2] not-italic relative shrink-0 text-[10px] text-white tracking-[-0.3px] whitespace-nowrap">Sex</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellHeader1() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] h-[48px] min-h-px min-w-px relative" data-name="Table > Cell > Header">
+      <div aria-hidden="true" className="absolute border-[#149d20] border-[0.5px] border-solid inset-0 pointer-events-none" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[10px] items-center px-[20px] py-[15.5px] relative size-full">
+          <p className="font-['Poppins:Regular',sans-serif] leading-[1.2] not-italic relative shrink-0 text-[10px] text-white tracking-[-0.3px] whitespace-nowrap">External Clients</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellHeader2() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] h-[48px] min-h-px min-w-px relative" data-name="Table > Cell > Header">
+      <div aria-hidden="true" className="absolute border-[#149d20] border-[0.5px] border-solid inset-0 pointer-events-none" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[10px] items-center px-[20px] py-[15.5px] relative size-full">
+          <p className="font-['Poppins:Regular',sans-serif] leading-[1.2] not-italic relative shrink-0 text-[10px] text-white tracking-[-0.3px] whitespace-nowrap">Internal Clients</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellHeader3() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] h-[48px] min-h-px min-w-px relative" data-name="Table > Cell > Header">
+      <div aria-hidden="true" className="absolute border-[#149d20] border-[0.5px] border-solid inset-0 pointer-events-none" />
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex gap-[10px] items-center px-[20px] py-[15.5px] relative size-full">
+          <p className="font-['Poppins:Regular',sans-serif] leading-[1.2] not-italic relative shrink-0 text-[10px] text-white tracking-[-0.3px] whitespace-nowrap">Overall</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function PamdWorAccTableRow() {
+  return (
+    <div className="content-stretch flex items-start relative shrink-0 w-full" data-name="PAMD > Wor > Acc > Table > Row">
+      <TableCellHeader />
+      <TableCellHeader1 />
+      <TableCellHeader2 />
+      <TableCellHeader3 />
+    </div>
+  );
+}
+
+function TableCellBody() {
+  return (
+    <div className="flex-[1_0_0] h-[40px] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center p-[10px] relative size-full">
+          <div className="flex flex-[1_0_0] flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] min-h-px min-w-px not-italic relative text-[10px] text-black tracking-[-0.32px]">
+            <p className="leading-[1.25]">Male</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellBody1() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody2() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody3() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function PamdWorAccTableRow1() {
+  return (
+    <div className="bg-white content-stretch flex items-start relative shrink-0 w-full" data-name="PAMD > Wor > Acc > Table > Row">
+      <div aria-hidden="true" className="absolute border-[#c3c4c6] border-b border-solid inset-0 pointer-events-none" />
+      <TableCellBody />
+      <TableCellBody1 />
+      <TableCellBody2 />
+      <TableCellBody3 />
+    </div>
+  );
+}
+
+function TableCellBody4() {
+  return (
+    <div className="flex-[1_0_0] h-[40px] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center p-[10px] relative size-full">
+          <div className="flex flex-[1_0_0] flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] min-h-px min-w-px not-italic relative text-[10px] text-black tracking-[-0.32px]">
+            <p className="leading-[1.25]">Female</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellBody5() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody6() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody7() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function PamdWorAccTableRow2() {
+  return (
+    <div className="bg-[#eaffec] content-stretch flex items-start relative shrink-0 w-full" data-name="PAMD > Wor > Acc > Table > Row">
+      <div aria-hidden="true" className="absolute border-[#c3c4c6] border-b border-solid inset-0 pointer-events-none" />
+      <TableCellBody4 />
+      <TableCellBody5 />
+      <TableCellBody6 />
+      <TableCellBody7 />
+    </div>
+  );
+}
+
+function TableCellBody8() {
+  return (
+    <div className="flex-[1_0_0] h-[40px] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center p-[10px] relative size-full">
+          <div className="flex flex-[1_0_0] flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] min-h-px min-w-px not-italic relative text-[10px] text-black tracking-[-0.32px]">
+            <p className="leading-[1.25]">Did not specify</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellBody9() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody10() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody11() {
+  return (
+    <div className="flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function PamdWorAccTableRow3() {
+  return (
+    <div className="bg-white content-stretch flex items-start relative shrink-0 w-full" data-name="PAMD > Wor > Acc > Table > Row">
+      <div aria-hidden="true" className="absolute border-[#c3c4c6] border-b border-solid inset-0 pointer-events-none" />
+      <TableCellBody8 />
+      <TableCellBody9 />
+      <TableCellBody10 />
+      <TableCellBody11 />
+    </div>
+  );
+}
+
+function TableCellBody12() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] h-[40px] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="flex flex-row items-center size-full">
+        <div className="content-stretch flex items-center p-[10px] relative size-full">
+          <div className="flex flex-[1_0_0] flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] min-h-px min-w-px not-italic relative text-[10px] text-white tracking-[-0.32px]">
+            <p className="leading-[1.25]">Overall</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TableCellBody13() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody14() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function TableCellBody15() {
+  return (
+    <div className="bg-[#149d20] flex-[1_0_0] min-h-px min-w-px relative" data-name="Table > Cell > Body">
+      <div className="content-stretch flex items-start px-[20px] py-[10px] w-full" />
+    </div>
+  );
+}
+
+function PamdWorAccTableRow4() {
+  return (
+    <div className="bg-white content-stretch flex items-start relative shrink-0 w-full" data-name="PAMD > Wor > Acc > Table > Row">
+      <div aria-hidden="true" className="absolute border-[#c3c4c6] border-b border-solid inset-0 pointer-events-none" />
+      <TableCellBody12 />
+      <TableCellBody13 />
+      <TableCellBody14 />
+      <TableCellBody15 />
+    </div>
+  );
+}
+
+function TableScroll() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Table > Scroll">
+      <PamdWorAccTableRow />
+      <PamdWorAccTableRow1 />
+      <PamdWorAccTableRow2 />
+      <PamdWorAccTableRow3 />
+      <PamdWorAccTableRow4 />
+    </div>
+  );
+}
+
+function PamdWorAccTableScroll() {
+  return (
+    <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-between min-h-px min-w-px overflow-clip relative self-stretch z-[1]" data-name="PAMD > Wor > Acc > Table > Scroll">
+      <TableScroll />
+    </div>
+  );
+}
+
+function PamdWorAccTableBase() {
+  return (
+    <div className="content-stretch flex h-[208px] isolate items-start relative shrink-0 w-full" data-name="PAMD > Wor > Acc > Table > Base">
+      <PamdWorAccTableScroll />
+    </div>
+  );
+}
+
+function Container2() {
+  return (
+    <div className="h-[483px] relative shrink-0 w-full" data-name="Container">
+      <div className="overflow-clip rounded-[inherit] size-full">
+        <div className="content-stretch flex flex-col items-start pt-[32px] px-[32px] relative size-full">
+          <PamdWorAccTableBase />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Button1({ onClick }: { onClick?: () => void }) {
+  return (
+    <button className="cursor-pointer h-[48px] relative rounded-[5px] shrink-0 w-[230px] hover:bg-[#f3f4f6] transition-colors" data-name="Button" onClick={onClick}>
+      <div aria-hidden="true" className="absolute border border-[#149d20] border-solid inset-0 pointer-events-none rounded-[5px]" />
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[40px] relative size-full">
+        <p className="capitalize font-['Poppins:Regular',sans-serif] leading-[1.25] not-italic relative shrink-0 text-[#149d20] text-[16px] text-left whitespace-nowrap">Close</p>
+      </div>
+    </button>
+  );
+}
+
+function Button2() {
+  return (
+    <div className="bg-[#149d20] h-[48px] relative rounded-[5px] shrink-0 w-[230px]" data-name="Button">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[40px] relative size-full">
+        <p className="capitalize font-['Poppins:Regular',sans-serif] leading-[1.25] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap">Export</p>
+      </div>
+    </div>
+  );
+}
+
+function Container3({ onClose }: { onClose?: () => void }) {
+  return (
+    <div className="bg-[#f9fafb] relative shrink-0 w-full" data-name="Container">
+      <div aria-hidden="true" className="absolute border-[#e5e7eb] border-solid border-t inset-0 pointer-events-none" />
+      <div className="flex flex-row justify-end size-full">
+        <div className="content-stretch flex gap-[12px] items-start justify-end pb-[40px] pr-[32px] pt-[21px] relative w-full">
+          <Button1 onClick={onClose} />
+          <Button2 />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function Container({ onClose }: { onClose?: () => void }) {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start overflow-clip relative rounded-[16px] shadow-[0px_25px_50px_-12px_rgba(0,0,0,0.25)] size-full" data-name="Container">
+      <Container1 onClose={onClose} />
+      <Container2 />
+      <Container3 onClose={onClose} />
+    </div>
+  );
+}
